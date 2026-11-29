@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-11-28T03:22:02Z",
-  "generated_at_taipei": "2026-11-28 11:22:02+08:00",
-  "taipei_date": "2026-11-28",
+  "generated_at_utc": "2026-11-29T02:20:47Z",
+  "generated_at_taipei": "2026-11-29 10:20:47+08:00",
+  "taipei_date": "2026-11-29",
   "summary": {
     "total": 23,
     "success": 23,
@@ -11,10 +11,10 @@
     "台股加權": {
       "name": "台股加權",
       "status": "ok",
-      "source": "twse_index",
+      "source": "yahoo",
       "date": "2026-11-27",
-      "close": 39308.08,
-      "prev": 39151.81,
+      "close": 39308.0781,
+      "prev": 39151.8086,
       "pct": 0.4
     },
     "台積電(2330)": {
@@ -112,7 +112,7 @@
       "status": "ok",
       "source": "yahoo",
       "date": "2026-11-27",
-      "close": 9186.7061,
+      "close": 9186.71,
       "prev": 8774.8604,
       "pct": 4.69
     },
@@ -202,7 +202,7 @@
       "status": "ok",
       "source": "yahoo",
       "date": "2026-11-27",
-      "close": 104.014,
+      "close": 104.01,
       "prev": 103.67,
       "pct": 0.33
     },
