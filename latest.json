@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-07T02:41:17Z",
-  "generated_at_taipei": "2026-12-07 10:41:17+08:00",
-  "taipei_date": "2026-12-07",
+  "generated_at_utc": "2026-12-08T07:09:11Z",
+  "generated_at_taipei": "2026-12-08 15:09:11+08:00",
+  "taipei_date": "2026-12-08",
   "summary": {
     "total": 23,
     "success": 23,
@@ -12,208 +12,208 @@
       "name": "台股加權",
       "status": "ok",
       "source": "twse_index",
-      "date": "2026-12-04",
-      "close": 40963.46,
-      "prev": 42043.09,
-      "pct": -2.57
+      "date": "2026-12-08",
+      "close": 38976.81,
+      "prev": 38886.28,
+      "pct": 0.23
     },
     "台積電(2330)": {
       "name": "台積電(2330)",
       "status": "ok",
       "source": "yahoo",
-      "date": "2026-12-07",
-      "close": 2200.0,
-      "prev": 2260.0,
-      "pct": -2.65
+      "date": "2026-12-08",
+      "close": 2130.0,
+      "prev": 2140.0,
+      "pct": -0.47
     },
     "玉山金(2884)": {
       "name": "玉山金(2884)",
       "status": "ok",
       "source": "yahoo",
-      "date": "2026-12-07",
-      "close": 39.05,
-      "prev": 39.8,
-      "pct": -1.88
+      "date": "2026-12-08",
+      "close": 38.5,
+      "prev": 38.35,
+      "pct": 0.39
     },
     "兆豐金(2886)": {
       "name": "兆豐金(2886)",
       "status": "ok",
       "source": "yahoo",
-      "date": "2026-12-07",
-      "close": 46.1,
-      "prev": 47.45,
-      "pct": -2.85
+      "date": "2026-12-08",
+      "close": 45.5,
+      "prev": 46.4,
+      "pct": -1.94
     },
     "元大金(2885)": {
       "name": "元大金(2885)",
       "status": "ok",
       "source": "yahoo",
-      "date": "2026-12-07",
-      "close": 61.9,
-      "prev": 63.7,
-      "pct": -2.83
+      "date": "2026-12-08",
+      "close": 61.8,
+      "prev": 61.3,
+      "pct": 0.82
     },
     "台達電(2308)": {
       "name": "台達電(2308)",
       "status": "ok",
       "source": "yahoo",
-      "date": "2026-12-07",
-      "close": 1095.0,
-      "prev": 1200.0,
-      "pct": -8.75
+      "date": "2026-12-08",
+      "close": 1075.0,
+      "prev": 1080.0,
+      "pct": -0.46
     },
     "廣達(2382)": {
       "name": "廣達(2382)",
       "status": "ok",
       "source": "yahoo",
-      "date": "2026-12-07",
-      "close": 268.5,
-      "prev": 270.0,
-      "pct": -0.56
+      "date": "2026-12-08",
+      "close": 266.5,
+      "prev": 262.0,
+      "pct": 1.72
     },
     "健策(3653)": {
       "name": "健策(3653)",
       "status": "ok",
       "source": "yahoo",
-      "date": "2026-12-07",
-      "close": 4710.0,
-      "prev": 5100.0,
-      "pct": -7.65
+      "date": "2026-12-08",
+      "close": 4880.0,
+      "prev": 4590.0,
+      "pct": 6.32
     },
     "群聯(8299)": {
       "name": "群聯(8299)",
       "status": "ok",
       "source": "yahoo",
-      "date": "2026-12-07",
-      "close": 1700.0,
-      "prev": 1760.0,
-      "pct": -3.41
+      "date": "2026-12-08",
+      "close": 1660.0,
+      "prev": 1750.0,
+      "pct": -5.14
     },
     "S&P500": {
       "name": "S&P500",
       "status": "ok",
       "source": "yahoo",
-      "date": "2026-12-04",
-      "close": 7297.0698,
-      "prev": 7405.98,
-      "pct": -1.47
+      "date": "2026-12-07",
+      "close": 7222.54,
+      "prev": 7297.0698,
+      "pct": -1.02
     },
     "那指": {
       "name": "那指",
       "status": "ok",
       "source": "yahoo",
-      "date": "2026-12-04",
-      "close": 24186.7793,
-      "prev": 24773.0195,
-      "pct": -2.37
+      "date": "2026-12-07",
+      "close": 23826.0391,
+      "prev": 24186.7793,
+      "pct": -1.49
     },
     "費半": {
       "name": "費半",
       "status": "ok",
       "source": "yahoo",
-      "date": "2026-12-04",
-      "close": 9362.4805,
-      "prev": 10002.29,
-      "pct": -6.4
+      "date": "2026-12-07",
+      "close": 8991.8496,
+      "prev": 9362.4805,
+      "pct": -3.96
     },
     "NVDA": {
       "name": "NVDA",
       "status": "ok",
       "source": "yahoo",
-      "date": "2026-12-04",
-      "close": 138.81,
-      "prev": 150.57,
-      "pct": -7.81
+      "date": "2026-12-07",
+      "close": 130.87,
+      "prev": 138.81,
+      "pct": -5.72
     },
     "MU": {
       "name": "MU",
       "status": "ok",
       "source": "yahoo",
-      "date": "2026-12-04",
-      "close": 727.08,
-      "prev": 761.1,
-      "pct": -4.47
+      "date": "2026-12-07",
+      "close": 678.12,
+      "prev": 727.08,
+      "pct": -6.73
     },
     "GOOG": {
       "name": "GOOG",
       "status": "ok",
       "source": "yahoo",
-      "date": "2026-12-04",
-      "close": 281.75,
-      "prev": 287.74,
-      "pct": -2.08
+      "date": "2026-12-07",
+      "close": 283.98,
+      "prev": 281.75,
+      "pct": 0.79
     },
     "PLTR": {
       "name": "PLTR",
       "status": "ok",
       "source": "yahoo",
-      "date": "2026-12-04",
-      "close": 177.92,
-      "prev": 181.77,
-      "pct": -2.12
+      "date": "2026-12-07",
+      "close": 177.56,
+      "prev": 177.92,
+      "pct": -0.2
     },
     "SPY": {
       "name": "SPY",
       "status": "ok",
       "source": "yahoo",
-      "date": "2026-12-04",
-      "close": 728.08,
-      "prev": 739.18,
-      "pct": -1.5
+      "date": "2026-12-07",
+      "close": 721.14,
+      "prev": 728.08,
+      "pct": -0.95
     },
     "QQQ": {
       "name": "QQQ",
       "status": "ok",
       "source": "yahoo",
-      "date": "2026-12-04",
-      "close": 654.41,
-      "prev": 672.16,
-      "pct": -2.64
+      "date": "2026-12-07",
+      "close": 644.16,
+      "prev": 654.41,
+      "pct": -1.57
     },
     "VTI": {
       "name": "VTI",
       "status": "ok",
       "source": "yahoo",
-      "date": "2026-12-04",
-      "close": 359.9,
-      "prev": 364.87,
-      "pct": -1.36
+      "date": "2026-12-07",
+      "close": 356.1,
+      "prev": 359.9,
+      "pct": -1.06
     },
     "UUUU": {
       "name": "UUUU",
       "status": "ok",
       "source": "yahoo",
-      "date": "2026-12-04",
-      "close": 5.88,
-      "prev": 6.35,
-      "pct": -7.4
+      "date": "2026-12-07",
+      "close": 5.62,
+      "prev": 5.88,
+      "pct": -4.42
     },
     "美債10Y": {
       "name": "美債10Y",
       "status": "ok",
       "source": "yahoo",
-      "date": "2026-12-04",
-      "close": 5.022,
-      "prev": 5.076,
-      "pct": -1.06
+      "date": "2026-12-07",
+      "close": 5.004,
+      "prev": 5.022,
+      "pct": -0.36
     },
     "美元指數": {
       "name": "美元指數",
       "status": "ok",
       "source": "yahoo",
-      "date": "2026-12-06",
-      "close": 105.035,
-      "prev": 104.9,
-      "pct": 0.13
+      "date": "2026-12-08",
+      "close": 104.672,
+      "prev": 104.64,
+      "pct": 0.03
     },
     "VIX": {
       "name": "VIX",
       "status": "ok",
       "source": "yahoo",
-      "date": "2026-12-04",
-      "close": 21.67,
-      "prev": 18.46,
-      "pct": 17.39
+      "date": "2026-12-07",
+      "close": 23.26,
+      "prev": 21.67,
+      "pct": 7.34
     }
   },
   "missing_names": []
