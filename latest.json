@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-19T00:43:21Z",
-  "generated_at_taipei": "2026-12-19 08:43:21+08:00",
-  "taipei_date": "2026-12-19",
+  "generated_at_utc": "2026-12-19T23:55:43Z",
+  "generated_at_taipei": "2026-12-20 07:55:43+08:00",
+  "taipei_date": "2026-12-20",
   "summary": {
     "total": 23,
     "success": 23,
@@ -112,7 +112,7 @@
       "status": "ok",
       "source": "yahoo",
       "date": "2026-12-18",
-      "close": 10194.4121,
+      "close": 10194.4102,
       "prev": 10180.0303,
       "pct": 0.14
     },
@@ -202,9 +202,9 @@
       "status": "ok",
       "source": "yahoo",
       "date": "2026-12-18",
-      "close": 106.441,
+      "close": 106.29,
       "prev": 106.05,
-      "pct": 0.37
+      "pct": 0.23
     },
     "VIX": {
       "name": "VIX",
