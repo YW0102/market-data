@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-19T23:55:43Z",
-  "generated_at_taipei": "2026-12-20 07:55:43+08:00",
-  "taipei_date": "2026-12-20",
+  "generated_at_utc": "2026-12-21T00:31:26Z",
+  "generated_at_taipei": "2026-12-21 08:31:26+08:00",
+  "taipei_date": "2026-12-21",
   "summary": {
     "total": 23,
     "success": 23,
@@ -201,10 +201,10 @@
       "name": "美元指數",
       "status": "ok",
       "source": "yahoo",
-      "date": "2026-12-18",
-      "close": 106.29,
-      "prev": 106.05,
-      "pct": 0.23
+      "date": "2026-12-20",
+      "close": 106.324,
+      "prev": 106.29,
+      "pct": 0.03
     },
     "VIX": {
       "name": "VIX",
