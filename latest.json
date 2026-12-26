@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-25T01:28:34Z",
-  "generated_at_taipei": "2026-12-25 09:28:34+08:00",
-  "taipei_date": "2026-12-25",
+  "generated_at_utc": "2026-12-26T01:24:27Z",
+  "generated_at_taipei": "2026-12-26 09:24:27+08:00",
+  "taipei_date": "2026-12-26",
   "summary": {
     "total": 23,
     "success": 23,
@@ -112,7 +112,7 @@
       "status": "ok",
       "source": "yahoo",
       "date": "2026-12-24",
-      "close": 9743.2529,
+      "close": 9743.25,
       "prev": 9831.2695,
       "pct": -0.9
     },
@@ -120,73 +120,73 @@
       "name": "NVDA",
       "status": "ok",
       "source": "yahoo",
-      "date": "2026-12-23",
-      "close": 140.81,
-      "prev": 134.93,
-      "pct": 4.36
+      "date": "2026-12-24",
+      "close": 141.83,
+      "prev": 140.81,
+      "pct": 0.72
     },
     "MU": {
       "name": "MU",
       "status": "ok",
       "source": "yahoo",
-      "date": "2026-12-23",
-      "close": 771.03,
-      "prev": 773.92,
-      "pct": -0.37
+      "date": "2026-12-24",
+      "close": 760.19,
+      "prev": 771.03,
+      "pct": -1.41
     },
     "GOOG": {
       "name": "GOOG",
       "status": "ok",
       "source": "yahoo",
-      "date": "2026-12-23",
-      "close": 285.5,
-      "prev": 286.02,
-      "pct": -0.18
+      "date": "2026-12-24",
+      "close": 289.2,
+      "prev": 285.5,
+      "pct": 1.3
     },
     "PLTR": {
       "name": "PLTR",
       "status": "ok",
       "source": "yahoo",
-      "date": "2026-12-23",
-      "close": 207.83,
-      "prev": 205.75,
-      "pct": 1.01
+      "date": "2026-12-24",
+      "close": 208.16,
+      "prev": 207.83,
+      "pct": 0.16
     },
     "SPY": {
       "name": "SPY",
       "status": "ok",
       "source": "yahoo",
-      "date": "2026-12-23",
-      "close": 734.44,
-      "prev": 728.7,
+      "date": "2026-12-24",
+      "close": 740.23,
+      "prev": 734.44,
       "pct": 0.79
     },
     "QQQ": {
       "name": "QQQ",
       "status": "ok",
       "source": "yahoo",
-      "date": "2026-12-23",
-      "close": 677.26,
-      "prev": 669.19,
-      "pct": 1.21
+      "date": "2026-12-24",
+      "close": 680.84,
+      "prev": 677.26,
+      "pct": 0.53
     },
     "VTI": {
       "name": "VTI",
       "status": "ok",
       "source": "yahoo",
-      "date": "2026-12-23",
-      "close": 362.11,
-      "prev": 359.13,
-      "pct": 0.83
+      "date": "2026-12-24",
+      "close": 364.72,
+      "prev": 362.11,
+      "pct": 0.72
     },
     "UUUU": {
       "name": "UUUU",
       "status": "ok",
       "source": "yahoo",
-      "date": "2026-12-23",
-      "close": 6.55,
-      "prev": 6.09,
-      "pct": 7.55
+      "date": "2026-12-24",
+      "close": 6.75,
+      "prev": 6.55,
+      "pct": 3.05
     },
     "美債10Y": {
       "name": "美債10Y",
@@ -202,7 +202,7 @@
       "status": "ok",
       "source": "yahoo",
       "date": "2026-12-24",
-      "close": 106.064,
+      "close": 106.06,
       "prev": 106.37,
       "pct": -0.29
     },
